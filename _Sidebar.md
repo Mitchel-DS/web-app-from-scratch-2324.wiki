@@ -4,5 +4,8 @@
 
 - [Concept]()
 - [Design]()
-- [Setup]()
+- [Features]()
+- [Data]()
+- [Issues]()
+- [Accessibility]()
 
