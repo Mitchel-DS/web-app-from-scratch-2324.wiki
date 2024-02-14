@@ -86,3 +86,5 @@ async function fetchProjects() {
 
 sources: 
 - https://www.freecodecamp.org/news/how-to-build-skeleton-screens-using-css-for-better-user-experience/
+
+### Scroll issues
